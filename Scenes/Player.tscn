@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cingvgho0nw8" path="res://Assets/Pocket_RPG/Characters/Char1_32x32.png" id="1_rpqav"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3ul55"]
-size = Vector2(12, 9)
+size = Vector2(10, 6)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kyqiw"]
 atlas = ExtResource("1_rpqav")
@@ -87,7 +87,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"walk_down",
-"speed": 7.0
+"speed": 8.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -104,7 +104,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"walk_left",
-"speed": 7.0
+"speed": 8.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -121,7 +121,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"walk_right",
-"speed": 7.0
+"speed": 8.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -138,7 +138,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"walk_up",
-"speed": 7.0
+"speed": 8.0
 }]
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=920927219]
@@ -146,11 +146,11 @@ motion_mode = 1
 script = ExtResource("1_kyqiw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=950793538]
-position = Vector2(0, 0.5)
+position = Vector2(0, 2)
 shape = SubResource("RectangleShape2D_3ul55")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1235014798]
 position = Vector2(0, -11)
 sprite_frames = SubResource("SpriteFrames_3ul55")
 animation = &"walk_down"
-frame_progress = 0.47424656
+frame_progress = 0.9267682

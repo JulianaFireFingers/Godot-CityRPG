@@ -24,7 +24,7 @@ func _physics_process(_delta: float) -> void:
 	direction.x = Input.get_axis("left", "right")
 	
 	if!(direction.x != 0 and direction.y != 0):
-		velocity = direction * 30
+		velocity = direction * 50
 	
 	move_and_slide()
 	
